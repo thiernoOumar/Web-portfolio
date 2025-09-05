@@ -1,0 +1,65 @@
+.vt323-regular {
+  font-family: "VT323", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.press-start-2p-regular {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: 50px 1fr 1fr 1fr 1fr 1fr;
+  height: 100vh;
+  gap: 10px;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 100px 1fr 50px;
+  gap: 20px;
+  justify-items: center;
+}
+
+.gradient-background {
+  background: linear-gradient(300deg, #F7522F, #CA2FF7, #3F2FF7);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/*positioning section 1*/
+.span-2 {
+  grid-row: span 2;
+}
+
+.list1 {
+  color: #FFF9AF;
+  list-style-type: none;
+  margin: 20px;
+}
+
+h2.list1 {
+  font-family:'Press Start 2P';
+}
+
+ul.list1 {
+  font-family: VT323;
+  font-size: 2rem;
+}
